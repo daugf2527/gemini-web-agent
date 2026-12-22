@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+bridge.token
+.DS_Store

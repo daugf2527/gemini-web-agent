@@ -1,0 +1,15 @@
+{
+  "name": "gemini-web-agent",
+  "version": "0.2.0",
+  "description": "Chrome MV3 Extension + Local WS/MCP Bridge for Web Gemini (gemini.google.com) automation",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "bridge": "node bridge/server.js",
+    "build:extension": "node scripts/build-extension.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "license": "MIT"
+}
